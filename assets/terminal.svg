@@ -1,19 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" width="920" height="390" role="img" aria-label="Derling Torres Campos - AI Engineer &amp; Web Developer Terminal Profile">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 410" width="920" height="410" role="img" aria-label="Derling Torres Campos - AI Engineer &amp; Web Developer Terminal Profile">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B0F17"/>
-      <stop offset="100%" stop-color="#05070A"/>
+      <stop offset="0%" stop-color="#120A1F"/>
+      <stop offset="100%" stop-color="#0A0612"/>
     </linearGradient>
     <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#111827"/>
-      <stop offset="100%" stop-color="#0B1120"/>
+      <stop offset="0%" stop-color="#1A102B"/>
+      <stop offset="100%" stop-color="#10081C"/>
     </linearGradient>
-    <linearGradient id="blueGlow" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#58A6FF"/>
-      <stop offset="100%" stop-color="#2F81F7"/>
+    <linearGradient id="violetGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E879F9"/>
+      <stop offset="50%" stop-color="#D2A8FF"/>
+      <stop offset="100%" stop-color="#A371F7"/>
     </linearGradient>
     <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
-      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.45"/>
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#2D1E4A" stroke-width="0.6" stroke-opacity="0.5"/>
     </pattern>
     <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
       <feGaussianBlur stdDeviation="2.5" result="blur"/>
@@ -23,23 +24,24 @@
       </feMerge>
     </filter>
     <clipPath id="windowClip">
-      <rect x="2" y="2" width="916" height="386" rx="12"/>
+      <rect x="2" y="2" width="916" height="406" rx="12"/>
     </clipPath>
     <clipPath id="leftPaneClip">
-      <rect x="20" y="64" width="286" height="278" rx="8"/>
+      <rect x="20" y="64" width="286" height="298" rx="8"/>
     </clipPath>
   </defs>
 
   <style>
     .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
-    .title-txt { fill: #8B949E; font-size: 12px; letter-spacing: 0.4px; }
-    .pane-hdr { fill: #58A6FF; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; }
-    .key { fill: #58A6FF; font-size: 12px; font-weight: 600; }
-    .arrow { fill: #2F81F7; font-size: 12px; }
-    .val { fill: #E6EDF8; font-size: 12px; }
-    .val-accent { fill: #79C0FF; font-size: 12px; font-weight: 600; }
-    .muted { fill: #6E7681; font-size: 10.5px; }
-    .status-ok { fill: #58A6FF; font-size: 11.5px; font-weight: 600; letter-spacing: 0.8px; }
+    .title-txt { fill: #A695C7; font-size: 12px; letter-spacing: 0.4px; }
+    .pane-hdr { fill: #D2A8FF; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; }
+    .key { fill: #D2A8FF; font-size: 12px; font-weight: 600; }
+    .arrow { fill: #A371F7; font-size: 12px; }
+    .val { fill: #F3ECFF; font-size: 12px; }
+    .val-accent { fill: #E5C8FF; font-size: 12px; font-weight: 600; }
+    .val-award { fill: #F0ABFC; font-size: 11.5px; font-weight: 600; }
+    .muted { fill: #8473A6; font-size: 10.5px; }
+    .status-ok { fill: #D2A8FF; font-size: 11.5px; font-weight: 600; letter-spacing: 0.8px; }
 
     @keyframes blink {
       0%, 49% { opacity: 1; }
@@ -51,7 +53,7 @@
       0% { transform: translateY(-20px); opacity: 0; }
       10% { opacity: 0.35; }
       90% { opacity: 0.35; }
-      100% { transform: translateY(270px); opacity: 0; }
+      100% { transform: translateY(290px); opacity: 0; }
     }
     .scanline { animation: scanMove 5.5s linear infinite; }
 
@@ -90,127 +92,125 @@
 
   <!-- Outer Window -->
   <g clip-path="url(#windowClip)">
-    <rect x="2" y="2" width="916" height="386" rx="12" fill="url(#bgGrad)"/>
+    <rect x="2" y="2" width="916" height="406" rx="12" fill="url(#bgGrad)"/>
 
     <!-- Title Bar -->
     <rect x="2" y="2" width="916" height="36" fill="url(#titleGrad)"/>
-    <line x1="2" y1="38" x2="918" y2="38" stroke="#1E293B" stroke-width="1"/>
+    <line x1="2" y1="38" x2="918" y2="38" stroke="#2D1E4A" stroke-width="1"/>
     <circle cx="24" cy="20" r="5.5" fill="#FF5F56"/>
     <circle cx="42" cy="20" r="5.5" fill="#FFBD2E"/>
     <circle cx="60" cy="20" r="5.5" fill="#27C93F"/>
     <text x="460" y="24" text-anchor="middle" class="mono title-txt">derling@costa-rica: ~/profile — zsh</text>
-    <text x="896" y="24" text-anchor="end" class="mono muted">v2.0</text>
+    <text x="896" y="24" text-anchor="end" class="mono muted">v2.1</text>
 
     <!-- Left Pane: VISUAL.MAP -->
-    <rect x="20" y="52" width="286" height="292" rx="8" fill="#070B12" stroke="#1E293B" stroke-width="1"/>
+    <rect x="20" y="52" width="286" height="312" rx="8" fill="#0B0615" stroke="#2D1E4A" stroke-width="1"/>
     <text x="34" y="70" class="mono pane-hdr">VISUAL.MAP</text>
     <text x="292" y="70" text-anchor="end" class="mono muted">[LIVE]</text>
-    <line x1="20" y1="78" x2="306" y2="78" stroke="#1E293B" stroke-width="1"/>
+    <line x1="20" y1="78" x2="306" y2="78" stroke="#2D1E4A" stroke-width="1"/>
 
     <g clip-path="url(#leftPaneClip)">
-      <rect x="20" y="78" width="286" height="266" fill="url(#grid)"/>
-      <!-- Subtle moving scanline -->
-      <rect x="20" y="78" width="286" height="18" fill="#58A6FF" fill-opacity="0.06" class="scanline"/>
-
-      <!-- Subtle corner brackets -->
-      <path d="M 32 98 L 32 90 L 40 90 M 294 98 L 294 90 L 286 90 M 32 324 L 32 332 L 40 332 M 294 324 L 294 332 L 286 332" fill="none" stroke="#2F81F7" stroke-width="1.2" stroke-opacity="0.6"/>
+      <rect x="20" y="78" width="286" height="286" fill="url(#grid)"/>
+      <rect x="20" y="78" width="286" height="18" fill="#D2A8FF" fill-opacity="0.06" class="scanline"/>
+      <path d="M 32 98 L 32 90 L 40 90 M 294 98 L 294 90 L 286 90 M 32 344 L 32 352 L 40 352 M 294 344 L 294 352 L 286 352" fill="none" stroke="#A371F7" stroke-width="1.2" stroke-opacity="0.65"/>
 
       <!-- Frame 1: Code Brackets </> -->
       <g class="frame frame-1">
-        <circle cx="163" cy="204" r="68" fill="none" stroke="#2F81F7" stroke-width="1" stroke-dasharray="4 4" class="pulse-ring"/>
-        <circle cx="163" cy="204" r="54" fill="#2F81F7" fill-opacity="0.05" stroke="#58A6FF" stroke-width="0.8" stroke-opacity="0.35"/>
-        <g filter="url(#softGlow)" fill="none" stroke="url(#blueGlow)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-          <polyline points="134,184 110,204 134,224"/>
-          <polyline points="192,184 216,204 192,224"/>
-          <line x1="173" y1="176" x2="153" y2="232"/>
+        <circle cx="163" cy="214" r="68" fill="none" stroke="#A371F7" stroke-width="1" stroke-dasharray="4 4" class="pulse-ring"/>
+        <circle cx="163" cy="214" r="54" fill="#A371F7" fill-opacity="0.06" stroke="#D2A8FF" stroke-width="0.8" stroke-opacity="0.4"/>
+        <g filter="url(#softGlow)" fill="none" stroke="url(#violetGlow)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="134,194 110,214 134,234"/>
+          <polyline points="192,194 216,214 192,234"/>
+          <line x1="173" y1="186" x2="153" y2="242"/>
         </g>
-        <text x="163" y="308" text-anchor="middle" class="mono muted">01 // AI + CODE ENGINE</text>
+        <text x="163" y="324" text-anchor="middle" class="mono muted">01 // AI + CODE ENGINE</text>
       </g>
 
       <!-- Frame 2: Wireframe Globe -->
       <g class="frame frame-2">
-        <g filter="url(#softGlow)" fill="none" stroke="#58A6FF" stroke-width="1.4">
-          <circle cx="163" cy="204" r="62" stroke="url(#blueGlow)" stroke-width="2"/>
-          <ellipse cx="163" cy="204" rx="26" ry="62" stroke-opacity="0.75"/>
-          <ellipse cx="163" cy="204" rx="46" ry="62" stroke-opacity="0.45"/>
-          <line x1="101" y1="204" x2="225" y2="204" stroke-opacity="0.75"/>
-          <ellipse cx="163" cy="180" rx="57" ry="11" stroke-opacity="0.5"/>
-          <ellipse cx="163" cy="228" rx="57" ry="11" stroke-opacity="0.5"/>
-          <line x1="163" y1="142" x2="163" y2="266" stroke-opacity="0.6"/>
+        <g filter="url(#softGlow)" fill="none" stroke="#D2A8FF" stroke-width="1.4">
+          <circle cx="163" cy="214" r="62" stroke="url(#violetGlow)" stroke-width="2"/>
+          <ellipse cx="163" cy="214" rx="26" ry="62" stroke-opacity="0.75"/>
+          <ellipse cx="163" cy="214" rx="46" ry="62" stroke-opacity="0.45"/>
+          <line x1="101" y1="214" x2="225" y2="214" stroke-opacity="0.75"/>
+          <ellipse cx="163" cy="190" rx="57" ry="11" stroke-opacity="0.5"/>
+          <ellipse cx="163" cy="238" rx="57" ry="11" stroke-opacity="0.5"/>
+          <line x1="163" y1="152" x2="163" y2="276" stroke-opacity="0.6"/>
         </g>
-        <circle cx="145" cy="196" r="3.5" fill="#58A6FF"/>
-        <circle cx="188" cy="214" r="3" fill="#2F81F7"/>
-        <text x="163" y="308" text-anchor="middle" class="mono muted">02 // COSTA RICA · GLOBAL</text>
+        <circle cx="145" cy="206" r="3.5" fill="#E879F9"/>
+        <circle cx="188" cy="224" r="3" fill="#A371F7"/>
+        <text x="163" y="324" text-anchor="middle" class="mono muted">02 // COSTA RICA · GLOBAL</text>
       </g>
 
       <!-- Frame 3: Geometric "D" Monogram + Blockchain Nodes -->
       <g class="frame frame-3">
-        <polygon points="163,136 222,170 222,238 163,272 104,238 104,170" fill="#2F81F7" fill-opacity="0.06" stroke="#2F81F7" stroke-width="1.4" stroke-dasharray="5 3"/>
-        <g filter="url(#softGlow)" fill="none" stroke="url(#blueGlow)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M 136 168 L 136 240 L 166 240 C 190 240 202 224 202 204 C 202 184 190 168 166 168 Z"/>
+        <polygon points="163,146 222,180 222,248 163,282 104,248 104,180" fill="#A371F7" fill-opacity="0.07" stroke="#A371F7" stroke-width="1.4" stroke-dasharray="5 3"/>
+        <g filter="url(#softGlow)" fill="none" stroke="url(#violetGlow)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M 136 178 L 136 250 L 166 250 C 190 250 202 234 202 214 C 202 194 190 178 166 178 Z"/>
         </g>
-        <circle cx="163" cy="136" r="3.5" fill="#58A6FF"/>
-        <circle cx="222" cy="170" r="3.5" fill="#58A6FF"/>
-        <circle cx="222" cy="238" r="3.5" fill="#2F81F7"/>
-        <circle cx="163" cy="272" r="3.5" fill="#58A6FF"/>
-        <circle cx="104" cy="238" r="3.5" fill="#2F81F7"/>
-        <circle cx="104" cy="170" r="3.5" fill="#58A6FF"/>
-        <text x="163" y="308" text-anchor="middle" class="mono muted">03 // DERLING · BLOCKCHAIN</text>
+        <circle cx="163" cy="146" r="3.5" fill="#E879F9"/>
+        <circle cx="222" cy="180" r="3.5" fill="#D2A8FF"/>
+        <circle cx="222" cy="248" r="3.5" fill="#A371F7"/>
+        <circle cx="163" cy="282" r="3.5" fill="#E879F9"/>
+        <circle cx="104" cy="248" r="3.5" fill="#A371F7"/>
+        <circle cx="104" cy="180" r="3.5" fill="#D2A8FF"/>
+        <text x="163" y="324" text-anchor="middle" class="mono muted">03 // DERLING · BLOCKCHAIN</text>
       </g>
 
       <!-- Frame 4: Launch / Rocket Vector -->
       <g class="frame frame-4">
-        <circle cx="163" cy="204" r="64" fill="none" stroke="#1E293B" stroke-width="1"/>
-        <g filter="url(#softGlow)" fill="none" stroke="url(#blueGlow)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M 163 148 C 181 168 183 196 179 220 L 147 220 C 143 196 145 168 163 148 Z" fill="#2F81F7" fill-opacity="0.1"/>
-          <circle cx="163" cy="186" r="8" stroke="#58A6FF"/>
-          <path d="M 147 204 L 131 220 L 147 220"/>
-          <path d="M 179 204 L 195 220 L 179 220"/>
-          <path d="M 155 228 L 163 250 L 171 228" stroke="#58A6FF"/>
-          <line x1="163" y1="256" x2="163" y2="266" stroke="#2F81F7" stroke-opacity="0.7"/>
+        <circle cx="163" cy="214" r="64" fill="none" stroke="#2D1E4A" stroke-width="1"/>
+        <g filter="url(#softGlow)" fill="none" stroke="url(#violetGlow)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M 163 158 C 181 178 183 206 179 230 L 147 230 C 143 206 145 178 163 158 Z" fill="#A371F7" fill-opacity="0.12"/>
+          <circle cx="163" cy="196" r="8" stroke="#E879F9"/>
+          <path d="M 147 214 L 131 230 L 147 230"/>
+          <path d="M 179 214 L 195 230 L 179 230"/>
+          <path d="M 155 238 L 163 260 L 171 238" stroke="#E879F9"/>
+          <line x1="163" y1="266" x2="163" y2="276" stroke="#A371F7" stroke-opacity="0.7"/>
         </g>
-        <text x="163" y="308" text-anchor="middle" class="mono muted">04 // SHIP REAL THINGS</text>
+        <text x="163" y="324" text-anchor="middle" class="mono muted">04 // SHIP REAL THINGS</text>
       </g>
     </g>
 
     <!-- Right Pane: SYSTEM.INFO -->
-    <rect x="320" y="52" width="580" height="292" rx="8" fill="#070B12" stroke="#1E293B" stroke-width="1"/>
+    <rect x="320" y="52" width="580" height="312" rx="8" fill="#0B0615" stroke="#2D1E4A" stroke-width="1"/>
     <text x="336" y="70" class="mono pane-hdr">SYSTEM.INFO</text>
     <text x="884" y="70" text-anchor="end" class="mono muted">neofetch --derling</text>
-    <line x1="320" y1="78" x2="900" y2="78" stroke="#1E293B" stroke-width="1"/>
+    <line x1="320" y1="78" x2="900" y2="78" stroke="#2D1E4A" stroke-width="1"/>
 
     <g class="mono">
-      <text x="336" y="100" class="key">Subject</text>       <text x="448" y="100" class="arrow">-&gt;</text> <text x="472" y="100" class="val-accent">Derling Torres Campos</text>
-      <text x="336" y="119" class="key">Role</text>          <text x="448" y="119" class="arrow">-&gt;</text> <text x="472" y="119" class="val-accent">AI Engineer &amp; Self-taught Web Developer</text>
-      <text x="336" y="138" class="key">Location</text>      <text x="448" y="138" class="arrow">-&gt;</text> <text x="472" y="138" class="val">Costa Rica (UTC-6)</text>
-      <text x="336" y="157" class="key">Building</text>      <text x="448" y="157" class="arrow">-&gt;</text> <text x="472" y="157" class="val">CodeMentor · Nexus · Building on Blockchain</text>
-      <text x="336" y="176" class="key">TechStack</text>     <text x="448" y="176" class="arrow">-&gt;</text> <text x="472" y="176" class="val">TypeScript / React / Node.js / Supabase</text>
-      <text x="336" y="195" class="key">Core.Lang</text>     <text x="448" y="195" class="arrow">-&gt;</text> <text x="472" y="195" class="val">Español / English</text>
-      <text x="336" y="214" class="key">Core.Frontend</text> <text x="448" y="214" class="arrow">-&gt;</text> <text x="472" y="214" class="val">TypeScript / React / Vue / Angular</text>
-      <text x="336" y="233" class="key">Core.Backend</text>  <text x="448" y="233" class="arrow">-&gt;</text> <text x="472" y="233" class="val">Node.js / Python / PHP / Java / C++</text>
-      <text x="336" y="252" class="key">Core.Database</text> <text x="448" y="252" class="arrow">-&gt;</text> <text x="472" y="252" class="val">PostgreSQL (Supabase)</text>
-      <text x="336" y="271" class="key">Deploy</text>        <text x="448" y="271" class="arrow">-&gt;</text> <text x="472" y="271" class="val">Vercel · Git / GitHub</text>
-      <text x="336" y="290" class="key">Community</text>     <text x="448" y="290" class="arrow">-&gt;</text> <text x="472" y="290" class="val">Zeek (Technical volunteer) · @devling.ai</text>
-      <text x="336" y="309" class="key">Mission</text>       <text x="448" y="309" class="arrow">-&gt;</text> <text x="472" y="309" class="val">ship real things &amp; help beginners learn w/ AI</text>
+      <text x="336" y="99"  class="key">Subject</text>       <text x="446" y="99"  class="arrow">-&gt;</text> <text x="470" y="99"  class="val-accent">Derling Torres Campos</text>
+      <text x="336" y="118" class="key">Role</text>          <text x="446" y="118" class="arrow">-&gt;</text> <text x="470" y="118" class="val-accent">AI Engineer &amp; Self-taught Web Developer</text>
+      <text x="336" y="137" class="key">Location</text>      <text x="446" y="137" class="arrow">-&gt;</text> <text x="470" y="137" class="val">Costa Rica (UTC-6)</text>
+      <text x="336" y="156" class="key">Awards</text>        <text x="446" y="156" class="arrow">-&gt;</text> <text x="470" y="156" class="val-award">3rd place · NASA Space Apps Challenge (GaiaTrack)</text>
+      <text x="336" y="175" class="key">Building</text>      <text x="446" y="175" class="arrow">-&gt;</text> <text x="470" y="175" class="val">CodeMentor · Nexus · Building on Blockchain</text>
+      <text x="336" y="194" class="key">TechStack</text>     <text x="446" y="194" class="arrow">-&gt;</text> <text x="470" y="194" class="val">TypeScript / React / Node.js / Supabase</text>
+      <text x="336" y="213" class="key">Core.Lang</text>     <text x="446" y="213" class="arrow">-&gt;</text> <text x="470" y="213" class="val">Español / English</text>
+      <text x="336" y="232" class="key">Core.Frontend</text> <text x="446" y="232" class="arrow">-&gt;</text> <text x="470" y="232" class="val">TypeScript / React / Vue / Angular</text>
+      <text x="336" y="251" class="key">Core.Backend</text>  <text x="446" y="251" class="arrow">-&gt;</text> <text x="470" y="251" class="val">Node.js / Python / PHP / Java / C++</text>
+      <text x="336" y="270" class="key">Core.Database</text> <text x="446" y="270" class="arrow">-&gt;</text> <text x="470" y="270" class="val">PostgreSQL (Supabase)</text>
+      <text x="336" y="289" class="key">Deploy</text>        <text x="446" y="289" class="arrow">-&gt;</text> <text x="470" y="289" class="val">Vercel · Git / GitHub</text>
+      <text x="336" y="308" class="key">Community</text>     <text x="446" y="308" class="arrow">-&gt;</text> <text x="470" y="308" class="val">Technical team volunteer at Zeek · @devling.ai</text>
+      <text x="336" y="327" class="key">Mission</text>       <text x="446" y="327" class="arrow">-&gt;</text> <text x="470" y="327" class="val">ship real things &amp; help beginners learn w/ AI</text>
     </g>
 
-    <!-- Palette Swatch Dots inside System Info bottom -->
-    <g transform="translate(336, 326)">
-      <rect x="0" y="0" width="14" height="6" rx="2" fill="#05070A" stroke="#30363D" stroke-width="0.6"/>
-      <rect x="20" y="0" width="14" height="6" rx="2" fill="#1E293B"/>
-      <rect x="40" y="0" width="14" height="6" rx="2" fill="#2F81F7"/>
-      <rect x="60" y="0" width="14" height="6" rx="2" fill="#58A6FF"/>
-      <rect x="80" y="0" width="14" height="6" rx="2" fill="#E6EDF8"/>
+    <!-- Palette Swatch Dots -->
+    <g transform="translate(336, 344)">
+      <rect x="0" y="0" width="14" height="6" rx="2" fill="#0A0612" stroke="#3B2660" stroke-width="0.6"/>
+      <rect x="20" y="0" width="14" height="6" rx="2" fill="#2D1E4A"/>
+      <rect x="40" y="0" width="14" height="6" rx="2" fill="#A371F7"/>
+      <rect x="60" y="0" width="14" height="6" rx="2" fill="#D2A8FF"/>
+      <rect x="80" y="0" width="14" height="6" rx="2" fill="#E879F9"/>
     </g>
 
     <!-- Bottom Status Bar -->
-    <line x1="2" y1="356" x2="918" y2="356" stroke="#1E293B" stroke-width="1"/>
-    <rect x="2" y="357" width="916" height="31" fill="#06090F"/>
-    <circle cx="24" cy="372" r="4.5" fill="#58A6FF" class="blink-dot"/>
-    <text x="36" y="376" class="mono status-ok">ALL SYSTEMS NORMAL</text>
-    <text x="896" y="376" text-anchor="end" class="mono muted">LEARNING IN PUBLIC · AI &amp; BLOCKCHAIN</text>
+    <line x1="2" y1="376" x2="918" y2="376" stroke="#2D1E4A" stroke-width="1"/>
+    <rect x="2" y="377" width="916" height="31" fill="#080410"/>
+    <circle cx="24" cy="392" r="4.5" fill="#E879F9" class="blink-dot"/>
+    <text x="36" y="396" class="mono status-ok">ALL SYSTEMS NORMAL</text>
+    <text x="896" y="396" text-anchor="end" class="mono muted">LEARNING IN PUBLIC · AI &amp; BLOCKCHAIN</text>
   </g>
 
   <!-- Crisp outer border -->
-  <rect x="2" y="2" width="916" height="386" rx="12" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="2" y="2" width="916" height="406" rx="12" fill="none" stroke="#2D1E4A" stroke-width="1.5"/>
 </svg>

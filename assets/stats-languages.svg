@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 200" width="420" height="200" role="img" aria-label="Derling07 Top Languages">
   <defs>
     <linearGradient id="bgL" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B0F17"/>
-      <stop offset="100%" stop-color="#06090F"/>
+      <stop offset="0%" stop-color="#120A1F"/>
+      <stop offset="100%" stop-color="#0A0612"/>
     </linearGradient>
     <clipPath id="barClip">
       <rect x="18" y="54" width="384" height="10" rx="5"/>
@@ -10,48 +10,48 @@
   </defs>
   <style>
     .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, Menlo, monospace; }
-    .hdr { fill: #58A6FF; font-size: 12.5px; font-weight: 700; letter-spacing: 1px; }
-    .sub { fill: #6E7681; font-size: 10px; }
-    .k { fill: #E6EDF8; font-size: 11.5px; }
-    .v { fill: #8B949E; font-size: 11.5px; font-weight: 600; }
+    .hdr { fill: #D2A8FF; font-size: 12.5px; font-weight: 700; letter-spacing: 1px; }
+    .sub { fill: #8473A6; font-size: 10px; }
+    .k { fill: #F3ECFF; font-size: 11.5px; }
+    .v { fill: #B7A8D6; font-size: 11.5px; font-weight: 600; }
   </style>
-  <rect x="1" y="1" width="418" height="198" rx="10" fill="url(#bgL)" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="1" y="1" width="418" height="198" rx="10" fill="url(#bgL)" stroke="#2D1E4A" stroke-width="1.2"/>
   <text x="18" y="27" class="mono hdr">TOP.LANGUAGES // PUBLIC REPOS</text>
   <text x="402" y="27" text-anchor="end" class="mono sub">synced 2026-12-23</text>
-  <line x1="18" y1="38" x2="402" y2="38" stroke="#1E293B" stroke-width="0.9"/>
+  <line x1="18" y1="38" x2="402" y2="38" stroke="#2D1E4A" stroke-width="0.9"/>
   <g clip-path="url(#barClip)">
-    <rect x="18" y="54" width="384" height="10" fill="#161B22"/>
-    <rect x="18.0" y="54" width="235.4" height="10" fill="#3572A5"/>
-    <rect x="253.4" y="54" width="125.7" height="10" fill="#3178C6"/>
-    <rect x="379.1" y="54" width="11.6" height="10" fill="#58A6FF"/>
-    <rect x="390.7" y="54" width="6.9" height="10" fill="#F1E05A"/>
-    <rect x="397.5" y="54" width="3.8" height="10" fill="#563D7C"/>
+    <rect x="18" y="54" width="384" height="10" fill="#1D1233"/>
+    <rect x="18.0" y="54" width="235.4" height="10" fill="#A371F7"/>
+    <rect x="253.4" y="54" width="125.7" height="10" fill="#D2A8FF"/>
+    <rect x="379.1" y="54" width="11.6" height="10" fill="#E879F9"/>
+    <rect x="390.7" y="54" width="6.9" height="10" fill="#F0ABFC"/>
+    <rect x="397.5" y="54" width="3.8" height="10" fill="#8B5CF6"/>
   </g>
   <g class="mono">
-    <circle cx="24" cy="88" r="4" fill="#3572A5"/>
+    <circle cx="24" cy="88" r="4" fill="#A371F7"/>
     <text x="36" y="92" class="k">Python</text>
-    <rect x="190" y="84" width="150" height="6" rx="3" fill="#161B22"/>
-    <rect x="190" y="84" width="91.9" height="6" rx="3" fill="#3572A5"/>
+    <rect x="190" y="84" width="150" height="6" rx="3" fill="#1D1233"/>
+    <rect x="190" y="84" width="91.9" height="6" rx="3" fill="#A371F7"/>
     <text x="400" y="92" text-anchor="end" class="v">61.3%</text>
-    <circle cx="24" cy="109" r="4" fill="#3178C6"/>
+    <circle cx="24" cy="109" r="4" fill="#D2A8FF"/>
     <text x="36" y="113" class="k">TypeScript</text>
-    <rect x="190" y="105" width="150" height="6" rx="3" fill="#161B22"/>
-    <rect x="190" y="105" width="49.1" height="6" rx="3" fill="#3178C6"/>
+    <rect x="190" y="105" width="150" height="6" rx="3" fill="#1D1233"/>
+    <rect x="190" y="105" width="49.1" height="6" rx="3" fill="#D2A8FF"/>
     <text x="400" y="113" text-anchor="end" class="v">32.7%</text>
-    <circle cx="24" cy="130" r="4" fill="#58A6FF"/>
+    <circle cx="24" cy="130" r="4" fill="#E879F9"/>
     <text x="36" y="134" class="k">PLpgSQL</text>
-    <rect x="190" y="126" width="150" height="6" rx="3" fill="#161B22"/>
-    <rect x="190" y="126" width="4.5" height="6" rx="3" fill="#58A6FF"/>
+    <rect x="190" y="126" width="150" height="6" rx="3" fill="#1D1233"/>
+    <rect x="190" y="126" width="4.5" height="6" rx="3" fill="#E879F9"/>
     <text x="400" y="134" text-anchor="end" class="v">3.0%</text>
-    <circle cx="24" cy="151" r="4" fill="#F1E05A"/>
+    <circle cx="24" cy="151" r="4" fill="#F0ABFC"/>
     <text x="36" y="155" class="k">JavaScript</text>
-    <rect x="190" y="147" width="150" height="6" rx="3" fill="#161B22"/>
-    <rect x="190" y="147" width="4.0" height="6" rx="3" fill="#F1E05A"/>
+    <rect x="190" y="147" width="150" height="6" rx="3" fill="#1D1233"/>
+    <rect x="190" y="147" width="4.0" height="6" rx="3" fill="#F0ABFC"/>
     <text x="400" y="155" text-anchor="end" class="v">1.8%</text>
-    <circle cx="24" cy="172" r="4" fill="#563D7C"/>
+    <circle cx="24" cy="172" r="4" fill="#8B5CF6"/>
     <text x="36" y="176" class="k">CSS</text>
-    <rect x="190" y="168" width="150" height="6" rx="3" fill="#161B22"/>
-    <rect x="190" y="168" width="4.0" height="6" rx="3" fill="#563D7C"/>
+    <rect x="190" y="168" width="150" height="6" rx="3" fill="#1D1233"/>
+    <rect x="190" y="168" width="4.0" height="6" rx="3" fill="#8B5CF6"/>
     <text x="400" y="176" text-anchor="end" class="v">1.0%</text>
   </g>
 </svg>
