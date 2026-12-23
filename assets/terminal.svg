@@ -190,7 +190,7 @@
       <text x="336" y="251" class="key">Core.Backend</text>  <text x="446" y="251" class="arrow">-&gt;</text> <text x="470" y="251" class="val">Node.js / Python / PHP / Java / C++</text>
       <text x="336" y="270" class="key">Core.Database</text> <text x="446" y="270" class="arrow">-&gt;</text> <text x="470" y="270" class="val">PostgreSQL (Supabase)</text>
       <text x="336" y="289" class="key">Deploy</text>        <text x="446" y="289" class="arrow">-&gt;</text> <text x="470" y="289" class="val">Vercel · Git / GitHub</text>
-      <text x="336" y="308" class="key">Community</text>     <text x="446" y="308" class="arrow">-&gt;</text> <text x="470" y="308" class="val">Technical team volunteer at Zeek · @devling.ai</text>
+      <text x="336" y="308" class="key">Community</text>     <text x="446" y="308" class="arrow">-&gt;</text> <text x="470" y="308" class="val">Stellar LATAM · Zeek Technical · @devling.ai</text>
       <text x="336" y="327" class="key">Mission</text>       <text x="446" y="327" class="arrow">-&gt;</text> <text x="470" y="327" class="val">ship real things &amp; help beginners learn w/ AI</text>
     </g>
 

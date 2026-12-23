@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 132" width="420" height="132" role="img" aria-label="Entregas · Gastos · Nosotros">
+  <defs>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#120A1F"/>
+      <stop offset="100%" stop-color="#0A0612"/>
+    </linearGradient>
+    <linearGradient id="topBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A371F7"/>
+      <stop offset="100%" stop-color="#E879F9"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .tag { fill: #9B8FB8; font-size: 10px; letter-spacing: 0.8px; }
+    .title { fill: #F3ECFF; font-size: 15.5px; font-weight: 700; }
+    .desc { fill: #C8BBE3; font-size: 12px; }
+    .stack { fill: #D2A8FF; font-size: 10.5px; font-weight: 600; }
+    .bdg { fill: #D2A8FF; font-size: 10px; font-weight: 700; }
+  </style>
+  <rect x="1" y="1" width="418" height="130" rx="10" fill="url(#pbg)" stroke="#2D1E4A" stroke-width="1.2"/>
+  <rect x="16" y="1" width="72" height="2.5" rx="1" fill="url(#topBar)"/>
+  <text x="18" y="25" class="mono tag">04 // FULL-STACK</text>
+  <rect x="296" y="11" width="106" height="20" rx="10" fill="#1C1132" stroke="#3B2660" stroke-width="0.9"/>
+  <text x="349" y="24.5" text-anchor="middle" class="mono bdg">DAILY USE</text>
+  <text x="18" y="51" class="sans title">Entregas · Gastos · Nosotros</text>
+  <text x="18" y="74" class="sans desc">Personal apps: deadlines &amp; push alerts, expenses</text>
+  <text x="18" y="92" class="sans desc">with passkey/PIN, and a couples app with RLS.</text>
+  <line x1="18" y1="106" x2="402" y2="106" stroke="#23163B" stroke-width="0.9"/>
+  <text x="18" y="121" class="mono stack">React · TypeScript · Supabase · Vercel</text>
+</svg>

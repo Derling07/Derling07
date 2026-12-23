@@ -27,7 +27,7 @@ Hey! I'm **Derling**, an 18-year-old **AI Engineer** and self-taught web develop
 
 - 🏆 Placed **3rd in the NASA Space Apps Challenge** with **GaiaTrack**.
 - 🤖 Working as an `AI Engineer` — building **Nexus**, a personal multi-agent orchestrator *(in progress)*, and sharing beginner-friendly AI tips on [@devling.ai](https://www.instagram.com/devling.ai).
-- ⛓️ `Building on blockchain` — exploring decentralized tooling and real-world applications.
+- ⛓️ `Building on blockchain` — **Stellar LATAM Ambassador** *(Stellar Development Foundation / Blockchain Acceleration Foundation program)*.
 - 🛠️ Published [**CodeMentor**](https://github.com/Derling07/codementor) ([landing](https://derling07.github.io/codementor/), `v0.1.0`), a Spanish PR mentor GitHub Action with accessibility checks, and built [**Rastro**](https://github.com/Derling07/rastro) for the *Meta Global AI Developer Hackathon 2026*.
 - 📱 Shipped personal apps I actually use every day: `Entregas` (deadlines + countdowns + push notifications), `Gastos` (personal expenses protected with passkey & PIN), and `Nosotros` (couples app with auth & row-level security).
 - 🤝 Part of **Zeek** as a volunteer on the **Technical** team.
@@ -36,11 +36,61 @@ Hey! I'm **Derling**, an 18-year-old **AI Engineer** and self-taught web develop
 
 ---
 
+### highlights
+
+- 🏆 **3rd place — NASA Space Apps Challenge** with `GaiaTrack`
+- 🌐 **Stellar LATAM Ambassador** *(Stellar Development Foundation / Blockchain Acceleration Foundation program)*
+- 🧪 Built [**Rastro**](https://github.com/Derling07/rastro) for the *Meta Global AI Developer Hackathon 2026* *(Indie Developer Track)*
+- 🤝 Volunteer on the **Technical** team at **Zeek**
+- 🚀 Published [**CodeMentor `v0.1.0`**](https://github.com/Derling07/codementor)
+
+---
+
+### featured projects
+
+<p align="center">
+  <a href="https://github.com/Derling07/codementor">
+    <img src="./assets/project-codementor.svg" alt="CodeMentor — Spanish PR mentor GitHub Action" width="420" />
+  </a>
+  <a href="https://github.com/Derling07/rastro">
+    <img src="./assets/project-rastro.svg" alt="Rastro — Meta Global AI Developer Hackathon 2026" width="420" />
+  </a>
+  <img src="./assets/project-gaiatrack.svg" alt="GaiaTrack — 3rd place NASA Space Apps Challenge" width="420" />
+  <img src="./assets/project-personal-apps.svg" alt="Personal Apps — Entregas, Gastos, Nosotros" width="420" />
+  <img src="./assets/project-nexus.svg" alt="Nexus — Personal multi-agent orchestrator (in progress)" width="420" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Derling07/codementor">CodeMentor repo</a> ·
+  <a href="https://derling07.github.io/codementor/">CodeMentor landing</a> ·
+  <a href="https://github.com/Derling07/rastro">Rastro repo</a>
+</p>
+
+---
+
 ### my stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,react,vue,angular,html,css,nodejs,python,php,java,cpp,supabase,postgres,vercel,git,github,vscode,figma&perline=10" alt="My tech stack" />
 </p>
+
+---
+
+### community
+
+- 🌐 **Stellar LATAM Ambassador** — part of the Stellar Development Foundation / Blockchain Acceleration Foundation program.
+- 🤝 **Zeek** — volunteer on the **Technical** team.
+- 🎥 [**@devling.ai**](https://www.instagram.com/devling.ai) — sharing beginner-friendly AI tips on Instagram.
+- ☕ Active in developer community events such as **Cursor Café**.
+
+---
+
+### now
+
+- 🤖 Building **Nexus** *(personal multi-agent orchestrator)*
+- 🚀 Growing **CodeMentor**
+- 🧠 Going deeper on **AI agents** and **blockchain (Stellar)**
+- 🎓 Finishing **12th grade** at **CTP La Carpio**
 
 ---
 
@@ -57,3 +107,31 @@ Hey! I'm **Derling**, an 18-year-old **AI Engineer** and self-taught web develop
   <img src="./assets/stats-overview.svg" alt="Derling07 GitHub Stats" width="420" />
   <img src="./assets/stats-languages.svg" alt="Derling07 Top Languages" width="420" />
 </p>
+
+---
+
+### activity
+
+<p align="center">
+  <img src="./assets/activity-graph.svg" alt="Derling07 Contribution Activity Graph" width="100%" />
+</p>
+
+---
+
+<p align="center">
+  <strong>Let's connect</strong>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/derling-torres-campos-2a8297397">
+    <img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://x.com/DerlingTorres07">
+    <img src="https://img.shields.io/badge/X-0A0612?style=for-the-badge&logo=x&logoColor=D2A8FF" alt="X" />
+  </a>
+  <a href="https://www.instagram.com/devling.ai">
+    <img src="https://img.shields.io/badge/Instagram_%40devling.ai-120A1F?style=for-the-badge&logo=instagram&logoColor=E879F9" alt="Instagram @devling.ai" />
+  </a>
+</p>
+
+<p align="center"><em>Pura vida 🇨🇷</em></p>
