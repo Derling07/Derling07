@@ -1,40 +1,58 @@
-# Hi, I'm Derling 👋
+<p align="center">
+  <img src="./assets/terminal.svg" alt="Derling Torres Campos — AI Engineer &amp; Web Developer Terminal Profile" width="100%" />
+</p>
 
-I'm a self-taught web developer from Costa Rica 🇨🇷, finishing 12th grade in **Desarrollo y Diseño Web** at CTP La Carpio. I learn by building real apps and sharing what I figure out along the way.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=1100&color=58A6FF&center=true&vCenter=true&width=620&lines=AI+Engineer+%26+Web+Dev+from+Costa+Rica+%F0%9F%87%A8%F0%9F%87%B7;Building+on+Blockchain+%C2%B7+CodeMentor+%26+Nexus;Shipping+real+things%2C+learning+in+public" alt="Typing SVG" />
+</p>
 
-**Español:** desarrollador web autodidacta de Costa Rica. Aprendo construyendo y me gusta explicar lo que aprendo. 💙
+<p align="center">
+  <a href="https://www.linkedin.com/in/derling-torres-campos-2a8297397">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://x.com/DerlingTorres07">
+    <img src="https://img.shields.io/badge/X-05070A?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
+  <a href="https://www.instagram.com/devling.ai">
+    <img src="https://img.shields.io/badge/Instagram_%40devling.ai-111827?style=for-the-badge&logo=instagram&logoColor=58A6FF" alt="Instagram @devling.ai" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Derling07&label=VIEWS&color=2F81F7&style=for-the-badge" alt="Profile views" />
+</p>
 
-## 🚀 What I build
+---
 
-### [CodeMentor](https://github.com/Derling07/codementor)
-An open-source GitHub Action that reviews pull requests **in clear Spanish**, aimed at people who are learning to code. It runs 10 local accessibility and web-quality rules (no tokens needed) and uses Grok with your own API key to explain *why* each finding matters and *how* to fix it. It posts a single comment per PR and updates it on every push.
-`TypeScript · GitHub Actions · MIT` · [Landing page](https://derling07.github.io/codementor/) · [Release v0.1.0](https://github.com/Derling07/codementor/releases/tag/v0.1.0)
+### This is me :)
 
-### [Rastro](https://github.com/Derling07/rastro)
-A field notebook for camera clips: zones, rule-based counts, and notes that a person confirms before anything happens. Built for the Meta Global AI Developer Hackathon 2026.
-`Python · Next.js / TypeScript · Supabase · Docker · MIT`
+Hey! I'm **Derling**, an 18-year-old **AI Engineer** and self-taught web developer from **Costa Rica 🇨🇷**, finishing 12th grade in *Desarrollo y Diseño Web* at **CTP La Carpio**. *Pura vida* — I learn best by shipping real software, breaking things, and sharing what works along the way.
 
-## 🤝 Open source & community
+- 🤖 Working as an `AI Engineer` — building **Nexus**, a personal multi-agent orchestrator *(in progress)*, and sharing beginner-friendly AI tips on [@devling.ai](https://www.instagram.com/devling.ai).
+- ⛓️ `Building on blockchain` — exploring decentralized tooling and real-world applications.
+- 🛠️ Published [**CodeMentor**](https://github.com/Derling07/codementor) ([landing](https://derling07.github.io/codementor/), `v0.1.0`), a Spanish PR mentor GitHub Action with accessibility checks, and built [**Rastro**](https://github.com/Derling07/rastro) for the *Meta Global AI Developer Hackathon 2026*.
+- 📱 Shipped personal apps I actually use every day: `Entregas` (deadlines + countdowns + push notifications), `Gastos` (personal expenses protected with passkey & PIN), and `Nosotros` (couples app with auth & row-level security).
+- 🤝 Technical volunteer at **Zeek**, contributing to [ZEEKCR/builder-passport](https://github.com/ZEEKCR/builder-passport).
 
-I'm a volunteer in the **Technical** department at **Zeek**, where I contribute to [builder-passport](https://github.com/ZEEKCR/builder-passport), the registration, teams and projects platform for the ZEEK Builder Challenge.
+> My goal is simple: keep building useful tools with AI and community, and make the path easier for people just getting started.
 
-## 🛠️ Tech I work with
+---
 
-- **Languages:** TypeScript, JavaScript, Python, Java, PHP, C++
-- **Frontend:** React, Vue, Angular
-- **Backend & data:** Node.js, Supabase (PostgreSQL)
-- **Deploy:** Vercel
+### my stack
 
-## 🔭 Currently
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,vue,angular,html,css,nodejs,python,php,java,cpp,supabase,postgres,vercel,git,github,vscode,figma&perline=10" alt="My tech stack" />
+</p>
 
-- Improving **CodeMentor** and looking for feedback from learners and communities.
-- Building **Nexus**, a personal multi-agent orchestrator (in development).
-- Contributing to Zeek's **builder-passport**.
+---
 
-## 📫 Find me
+### signals
 
-- LinkedIn: [derling-torres-campos](https://www.linkedin.com/in/derling-torres-campos-2a8297397)
-- X: [@DerlingTorres07](https://x.com/DerlingTorres07)
-- Instagram (AI tips for beginner devs): [@devling.ai](https://www.instagram.com/devling.ai/)
+<p align="center">
+  <img src="./assets/radar-domains.svg" alt="Domains Focus Radar" width="420" />
+  <img src="./assets/radar-languages.svg" alt="Languages Toolkit Radar" width="420" />
+</p>
 
-Thanks for stopping by! 🙌
+<p align="center"><em>¿Los números importan? Un poquito. 😄</em></p>
+
+<p align="center">
+  <img src="./assets/stats-overview.svg" alt="Derling07 GitHub Stats" width="420" />
+  <img src="./assets/stats-languages.svg" alt="Derling07 Top Languages" width="420" />
+</p>
