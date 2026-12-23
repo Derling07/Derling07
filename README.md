@@ -29,7 +29,7 @@ Hey! I'm **Derling**, an 18-year-old **AI Engineer** and self-taught web develop
 - ⛓️ `Building on blockchain` — exploring decentralized tooling and real-world applications.
 - 🛠️ Published [**CodeMentor**](https://github.com/Derling07/codementor) ([landing](https://derling07.github.io/codementor/), `v0.1.0`), a Spanish PR mentor GitHub Action with accessibility checks, and built [**Rastro**](https://github.com/Derling07/rastro) for the *Meta Global AI Developer Hackathon 2026*.
 - 📱 Shipped personal apps I actually use every day: `Entregas` (deadlines + countdowns + push notifications), `Gastos` (personal expenses protected with passkey & PIN), and `Nosotros` (couples app with auth & row-level security).
-- 🤝 Technical volunteer at **Zeek**, contributing to [ZEEKCR/builder-passport](https://github.com/ZEEKCR/builder-passport).
+
 
 > My goal is simple: keep building useful tools with AI and community, and make the path easier for people just getting started.
 
