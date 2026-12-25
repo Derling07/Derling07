@@ -70,8 +70,48 @@ Hey! I'm **Derling**, an 18-year-old **AI Engineer** and self-taught web develop
 
 ### my stack
 
+<p align="center"><strong>Languages</strong></p>
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,vue,angular,html,css,nodejs,python,php,java,cpp,supabase,postgres,vercel,git,github,vscode,figma&perline=10" alt="My tech stack" />
+  <img src="https://img.shields.io/badge/HTML5-120A1F?style=for-the-badge&logo=html5&logoColor=D2A8FF" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-120A1F?style=for-the-badge&logo=css&logoColor=D2A8FF" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-120A1F?style=for-the-badge&logo=javascript&logoColor=D2A8FF" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-120A1F?style=for-the-badge&logo=typescript&logoColor=E879F9" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-120A1F?style=for-the-badge&logo=python&logoColor=D2A8FF" alt="Python" />
+  <img src="https://img.shields.io/badge/PHP-120A1F?style=for-the-badge&logo=php&logoColor=D2A8FF" alt="PHP" />
+  <img src="https://img.shields.io/badge/C%2B%2B-120A1F?style=for-the-badge&logo=cplusplus&logoColor=D2A8FF" alt="C++" />
+  <img src="https://img.shields.io/badge/Java-120A1F?style=for-the-badge&logo=openjdk&logoColor=D2A8FF" alt="Java" />
+  <img src="https://img.shields.io/badge/SQL-120A1F?style=for-the-badge&logo=postgresql&logoColor=D2A8FF" alt="SQL" />
+</p>
+
+<p align="center"><strong>Frameworks &amp; Runtime</strong></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React-1A102B?style=for-the-badge&logo=react&logoColor=E879F9" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-1A102B?style=for-the-badge&logo=nextdotjs&logoColor=D2A8FF" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-1A102B?style=for-the-badge&logo=tailwindcss&logoColor=D2A8FF" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Vue.js-1A102B?style=for-the-badge&logo=vuedotjs&logoColor=D2A8FF" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/Angular-1A102B?style=for-the-badge&logo=angular&logoColor=D2A8FF" alt="Angular" />
+  <img src="https://img.shields.io/badge/Node.js-1A102B?style=for-the-badge&logo=nodedotjs&logoColor=D2A8FF" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Vite-1A102B?style=for-the-badge&logo=vite&logoColor=D2A8FF" alt="Vite" />
+  <img src="https://img.shields.io/badge/React_Native-1A102B?style=for-the-badge&logo=react&logoColor=D2A8FF" alt="React Native" />
+</p>
+
+<p align="center"><strong>Databases &amp; Tools</strong></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PostgreSQL-0A0612?style=for-the-badge&logo=postgresql&logoColor=A371F7" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Supabase-0A0612?style=for-the-badge&logo=supabase&logoColor=A371F7" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Vercel-0A0612?style=for-the-badge&logo=vercel&logoColor=D2A8FF" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Git-0A0612?style=for-the-badge&logo=git&logoColor=A371F7" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-0A0612?style=for-the-badge&logo=github&logoColor=D2A8FF" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Cursor-0A0612?style=for-the-badge&logo=cursor&logoColor=E879F9" alt="Cursor" />
+  <img src="https://img.shields.io/badge/Figma-0A0612?style=for-the-badge&logo=figma&logoColor=D2A8FF" alt="Figma" />
+  <img src="https://img.shields.io/badge/Canva-0A0612?style=for-the-badge" alt="Canva" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vue,angular,vite,nodejs,python,php,cpp,java,postgres,supabase,vercel,git,github,vscode,figma&perline=11" alt="Tech stack icons" />
 </p>
 
 ---
