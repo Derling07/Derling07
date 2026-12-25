@@ -23,7 +23,7 @@
   </style>
   <rect x="1" y="1" width="854" height="228" rx="10" fill="url(#actBg)" stroke="#2D1E4A" stroke-width="1.2"/>
   <text x="18" y="27" class="mono hdr">ACTIVITY.GRAPH // LAST 30 DAYS</text>
-  <text x="838" y="27" text-anchor="end" class="mono sub">26 in 30d · 63 in 12m · synced 2026-12-24</text>
+  <text x="838" y="27" text-anchor="end" class="mono sub">26 in 30d · 63 in 12m · synced 2026-12-25</text>
   <line x1="18" y1="38" x2="838" y2="38" stroke="#2D1E4A" stroke-width="0.9"/>
   <g>
     <line x1="48" y1="194.0" x2="832" y2="194.0" stroke="#23163B" stroke-width="0.9"/>
@@ -36,18 +36,18 @@
     <text x="38" y="94.0" text-anchor="end" class="mono axis">8</text>
     <line x1="48" y1="56.0" x2="832" y2="56.0" stroke="#23163B" stroke-width="0.9"/>
     <text x="38" y="59.5" text-anchor="end" class="mono axis">10</text>
-    <path d="M 48.0 194.0 L 75.0 194.0 L 102.1 194.0 L 129.1 194.0 L 156.1 194.0 L 183.2 194.0 L 210.2 194.0 L 237.2 194.0 L 264.3 194.0 L 291.3 152.6 L 318.3 83.6 L 345.4 194.0 L 372.4 194.0 L 399.4 194.0 L 426.5 194.0 L 453.5 194.0 L 480.6 194.0 L 507.6 194.0 L 534.6 194.0 L 561.7 166.4 L 588.7 180.2 L 615.7 194.0 L 642.8 194.0 L 669.8 194.0 L 696.8 194.0 L 723.9 166.4 L 750.9 194.0 L 777.9 194.0 L 805.0 56.0 L 832.0 194.0 L 832.0 194.0 L 48.0 194.0 Z" fill="url(#actFill)"/>
-    <path d="M 48.0 194.0 L 75.0 194.0 L 102.1 194.0 L 129.1 194.0 L 156.1 194.0 L 183.2 194.0 L 210.2 194.0 L 237.2 194.0 L 264.3 194.0 L 291.3 152.6 L 318.3 83.6 L 345.4 194.0 L 372.4 194.0 L 399.4 194.0 L 426.5 194.0 L 453.5 194.0 L 480.6 194.0 L 507.6 194.0 L 534.6 194.0 L 561.7 166.4 L 588.7 180.2 L 615.7 194.0 L 642.8 194.0 L 669.8 194.0 L 696.8 194.0 L 723.9 166.4 L 750.9 194.0 L 777.9 194.0 L 805.0 56.0 L 832.0 194.0" fill="none" stroke="url(#actStroke)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="291.3" cy="152.6" r="3.4" fill="#E879F9" stroke="#0A0612" stroke-width="1.4"><title>2026-12-04: 3</title></circle>
-    <circle cx="318.3" cy="83.6" r="3.4" fill="#E879F9" stroke="#0A0612" stroke-width="1.4"><title>2026-12-05: 8</title></circle>
-    <circle cx="561.7" cy="166.4" r="3.4" fill="#E879F9" stroke="#0A0612" stroke-width="1.4"><title>2026-12-14: 2</title></circle>
-    <circle cx="588.7" cy="180.2" r="3.4" fill="#E879F9" stroke="#0A0612" stroke-width="1.4"><title>2026-12-15: 1</title></circle>
-    <circle cx="723.9" cy="166.4" r="3.4" fill="#E879F9" stroke="#0A0612" stroke-width="1.4"><title>2026-12-20: 2</title></circle>
-    <circle cx="805.0" cy="56.0" r="3.4" fill="#E879F9" stroke="#0A0612" stroke-width="1.4"><title>2026-12-23: 10</title></circle>
-    <text x="48.0" y="218" text-anchor="middle" class="mono axis">11-25</text>
-    <text x="237.2" y="218" text-anchor="middle" class="mono axis">12-02</text>
-    <text x="426.5" y="218" text-anchor="middle" class="mono axis">12-09</text>
-    <text x="615.7" y="218" text-anchor="middle" class="mono axis">12-16</text>
-    <text x="832.0" y="218" text-anchor="middle" class="mono axis">12-24</text>
+    <path d="M 48.0 194.0 L 75.0 194.0 L 102.1 194.0 L 129.1 194.0 L 156.1 194.0 L 183.2 194.0 L 210.2 194.0 L 237.2 194.0 L 264.3 152.6 L 291.3 83.6 L 318.3 194.0 L 345.4 194.0 L 372.4 194.0 L 399.4 194.0 L 426.5 194.0 L 453.5 194.0 L 480.6 194.0 L 507.6 194.0 L 534.6 166.4 L 561.7 180.2 L 588.7 194.0 L 615.7 194.0 L 642.8 194.0 L 669.8 194.0 L 696.8 166.4 L 723.9 194.0 L 750.9 194.0 L 777.9 56.0 L 805.0 194.0 L 832.0 194.0 L 832.0 194.0 L 48.0 194.0 Z" fill="url(#actFill)"/>
+    <path d="M 48.0 194.0 L 75.0 194.0 L 102.1 194.0 L 129.1 194.0 L 156.1 194.0 L 183.2 194.0 L 210.2 194.0 L 237.2 194.0 L 264.3 152.6 L 291.3 83.6 L 318.3 194.0 L 345.4 194.0 L 372.4 194.0 L 399.4 194.0 L 426.5 194.0 L 453.5 194.0 L 480.6 194.0 L 507.6 194.0 L 534.6 166.4 L 561.7 180.2 L 588.7 194.0 L 615.7 194.0 L 642.8 194.0 L 669.8 194.0 L 696.8 166.4 L 723.9 194.0 L 750.9 194.0 L 777.9 56.0 L 805.0 194.0 L 832.0 194.0" fill="none" stroke="url(#actStroke)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="264.3" cy="152.6" r="3.4" fill="#E879F9" stroke="#0A0612" stroke-width="1.4"><title>2026-12-04: 3</title></circle>
+    <circle cx="291.3" cy="83.6" r="3.4" fill="#E879F9" stroke="#0A0612" stroke-width="1.4"><title>2026-12-05: 8</title></circle>
+    <circle cx="534.6" cy="166.4" r="3.4" fill="#E879F9" stroke="#0A0612" stroke-width="1.4"><title>2026-12-14: 2</title></circle>
+    <circle cx="561.7" cy="180.2" r="3.4" fill="#E879F9" stroke="#0A0612" stroke-width="1.4"><title>2026-12-15: 1</title></circle>
+    <circle cx="696.8" cy="166.4" r="3.4" fill="#E879F9" stroke="#0A0612" stroke-width="1.4"><title>2026-12-20: 2</title></circle>
+    <circle cx="777.9" cy="56.0" r="3.4" fill="#E879F9" stroke="#0A0612" stroke-width="1.4"><title>2026-12-23: 10</title></circle>
+    <text x="48.0" y="218" text-anchor="middle" class="mono axis">11-26</text>
+    <text x="237.2" y="218" text-anchor="middle" class="mono axis">12-03</text>
+    <text x="426.5" y="218" text-anchor="middle" class="mono axis">12-10</text>
+    <text x="615.7" y="218" text-anchor="middle" class="mono axis">12-17</text>
+    <text x="832.0" y="218" text-anchor="middle" class="mono axis">12-25</text>
   </g>
 </svg>
